@@ -1,22 +1,19 @@
 # TaskTracker - Sistema de Seguimiento de Tareas
 
-API RESTful desarrollada en **Laravel** para la gestión y seguimiento de tareas de empleados. Los administradores crean y asignan tareas, mientras que los empleados las realizan, actualizan su estado y envían evidencia de su progreso. El frontend móvil se consume desde una app en **React Native**.
+Aplicación web y móvil diseñada para la asignación y seguimiento de tareas de empleados. Permite a los administradores gestionar proyectos y a los empleados reportar su progreso con evidencia visual.
 
-## Tecnologías
+## Características Principales
+*   **Gestión de Roles:** Autenticación segura (Admin/Empleado) mediante Laravel Sanctum.
+*   **Asignación de Tareas:** Creación y asignación de tareas con fechas límite.
+*   **Evidencias Visuales:** Procesamiento y optimización de imágenes para que los empleados suban fotos del progreso de su trabajo.
+*   **API RESTful:** Backend consumido por una aplicación móvil desarrollada en React Native.
 
-- **Backend:** Laravel (PHP)
-- **Base de Datos:** MySQL
-- **Frontend Móvil:** React Native (consumo de API)
-- **Autenticación:** Laravel Sanctum (Tokens)
+## Tecnologías Utilizadas
+*   **Backend:** PHP / Laravel
+*   **Base de Datos:** MySQL
+*   **Frontend Web:** Node.js
+*   **Frontend Móvil:** React Native
+*   **Autenticación:** Laravel Sanctum
 
-## Funcionalidades
-
-- **Administrador:**
-  - Crear, editar y eliminar tareas.
-  - Asignar tareas a empleados.
-  - Ver el progreso y evidencias enviadas.
-
-- **Empleado:**
-  - Ver tareas asignadas.
-  - Actualizar estado de la tarea (Pendiente, En Progreso, Completada).
-  - Subir evidencia (imágenes/documentos) del avance.
+## 👨‍💻 Mi Rol
+Desarrollé la API RESTful completa, implementé la lógica de autenticación y roles, y programé el sistema de procesamiento de imágenes para el almacenamiento seguro de las evidencias.
