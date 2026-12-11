@@ -15,5 +15,5 @@ Aplicación web y móvil diseñada para la asignación y seguimiento de tareas d
 *   **Frontend Móvil:** React Native
 *   **Autenticación:** Laravel Sanctum
 
-## 👨‍💻 Mi Rol
+## Mi Rol
 Desarrollé la API RESTful completa, implementé la lógica de autenticación y roles, y programé el sistema de procesamiento de imágenes para el almacenamiento seguro de las evidencias.
